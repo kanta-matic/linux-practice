@@ -1,0 +1,382 @@
+  1  pwd
+    2  ls
+    3  echo "Hello"
+    4  awk '{ print length, $0 }' file.txt | sort -nr | head -1
+    5  mkdir myfolder
+    6  pwd
+    7  cd ..
+    8  cd..
+    9  cd myfolder
+   10  ls
+   11  pwd
+   12  clear
+   13  mkdir myfolder
+   14  mkdir practice
+   15  wsl
+   16  cd
+   17  cd home
+   18  cd ~
+   19  pwd
+   20  mkdir myfolder
+   21  ls -1
+   22  mkdir test
+   23  ls
+   24  cd test
+   25  touch test.txt
+   26  cat
+   27  cat test.txt
+   28  vim test.txt
+   29  cat test.txt
+   30  clear
+   31  cat > studnet.txt
+   32  ls
+   33  cd test
+   34  ls
+   35  vim student.txt
+   36  cat stuent,txt
+   37  cat student.txt
+   38  cut -d " " -f 1,3 student.txt
+   39  awk'{print $1,$3}'student.txt
+   40  awk '{print $1 ,$3}'student.txt
+   41  awk '{print $1, $3}' student.txt
+   42  clear
+   43  cut -d " " -f 1,3 test.txt
+   44  cut -f 1,3 test.txt
+   45  cut -f 1,3 student.txt
+   46  cut -d " " -f 1,3 student.txt
+   47  awk'{print $1,$3}' student.txt
+   48  awk '{ print $1, $3 }' studnet.txt
+   49  awk '{ orint $1, $3}' student.txt
+   50  awk '{ print $1, $3}' studnet.txt
+   51  cat > friuts.txt
+   52  clear
+   53  ls
+   54  cd friuts.txt
+   55  cat fruits.txt
+   56  mv friuts.txt fruits.txt
+   57  ls
+   58  sort fruits.txt | uniq -d
+   59  sor fruits.txt | uniq -u
+   60  sort fruits.txt | uniq -u
+   61  touch email.txt
+   62  vim email.txt
+   63  cat email.txt
+   64  rm -r email.txt
+   65  ls
+   66  cat > email.txt
+   67  cat email.txt
+   68  cat > email.txt
+   69  clear
+   70  cat email.txt[
+   71  cat email.txt
+   72  sed 's/Dot/./g' email.txt
+   73  cat email.txt
+   74  sed 's/DOT/./g' email.txt
+   75  cat email.txt
+   76  sed 's/Dot/./g' email.txt
+   77  cat email.txt
+   78  cat -A email.txt
+   79  sed 's/DOT/./g' email.txt
+   80  # or
+   81  sed 's/Dot/./g' email.txt
+   82  # or
+   83  sed 's/DOT/./gI' email.txt
+   84  cat email.txt
+   85  rm -r email.txt
+   86  ls
+   87  cat > email.txt
+   88  cat email.txt
+   89  sed 's/DOT/./g email.txt'
+   90  cat email.txt
+   91  sed's/DOT/./g email.txt'
+   92  cat email.txt
+   93  sed' s/DOT/./g email.txt'
+   94  sed 's/Dot/./g' email.txt
+   95  sed 's/DOT/./g' email.txt
+   96  sed 's/./DOT/g' eamil.txt
+   97  cat email.txt
+   98  sed 's/DOT/./g' email.txt
+   99  clear
+  100  cat > name.txt
+  101  cat name.txt
+  102  wc name.txt
+  103  head -n 2 name.txt | tail -n 1
+  104  head -n 2 name.txt
+  105  head -n 2 name.txt | tail -n 1
+  106  nano compare.sh
+  107  chmod +x compare.sh
+  108  ./compare.sh
+  109  nano compare.sh
+  110  ls
+  111  cd test
+  112  ls
+  113  nano compare.sh
+  114  nano comare.sh
+  115  nano.compare.sh
+  116  nano compare.sh
+  117  ls
+  118  ls -a
+  119  mv compare.sh compare.sh
+  120  mv .compare.sh compare.sh
+  121  ls
+  122  nano compare.sh
+  123  ./compare.sh
+  124  nano compare.sh
+  125  ./compare.sh
+  126  nano compare.sh
+  127  ./compare.sh
+  128  nano compare.sh
+  129  ./compare.sh
+  130  nano compare.sh
+  131  ./compare.sh
+  132  nano compare.sh
+  133  ./compare.sh
+  134  nano countblank
+  135  nano countblank.sh
+  136  ./countblanl.sh
+  137  ./countblank.sh
+  138  ./ countblank.sh
+  139  nano countblank.sh
+  140  ./ countblank.sh
+  141  nano countblank.sh
+  142  ./countblank.sh
+  143  chmod +x countblank.sh
+  144  ./countblank.sh
+  145  ls
+  146  ./countblank.sh
+  147  nano countblank.sh
+  148  cleae
+  149  clear
+  150  pwd
+  151  cd test
+  152  pwd
+  153  clear
+  154  ls
+  155  cd ..
+  156  cd test
+  157  mkdir testtest
+  158  rmdir
+  159  rmdir testtest
+  160  pwd
+  161  ls
+  162  touch student01
+  163  cat student01
+  164  ls
+  165  rm student01
+  166  ls
+  167  clear
+  168  vim student.txt
+  169  rm -r student.txt
+  170  ls
+  171  cat student.txt
+  172  cat studnet.txt
+  173  rm -r studnet.txt
+  174  ls
+  175  vim student.txt
+  176  cat student.txt
+  177  cut -d " " -f 1,3 student.txt
+  178  awk '{print $1, $3}' student.txt
+  179  clear
+  180  cat student.txt
+  181  cut -d " " -f $1,$3 studnet.txt
+  182  cut -d " " -f 1,3 student.txt
+  183  awk '{print $1, $3}' student.txt
+  184  clear
+  185  cat fruits.txt
+  186  pwd
+  187  ls
+  188  cd test
+  189  pwd
+  190  ls
+  191  cd
+  192  mkdir test01
+  193  ls test 01
+  194  cd test 01
+  195  pwd
+  196  ls
+  197  cd test01
+  198  touch practice01.txt
+  199  ls
+  200  rm practice01.txt
+  201  clear
+  202  cat student.txt
+  203  touch student.txt
+  204  cat student.txt
+  205  vim student.txt
+  206  cat student.txt
+  207  cut -f1,3 student.txt
+  208  vim student.txt
+  209  cut -f1, 3 student.txt
+  210  cut -f1,3 student.txt
+  211  touch fruit.txt
+  212  rm fruit.txt
+  213  ls
+  214  vim fruit,txt
+  215  ls
+  216  vim fruit.txt
+  217  echo "Total fruits:"
+  218  wc -1 fruit.txt
+  219  ls
+  220  wc -1 fruit.txt
+  221  wc -l fruit.txt
+  222  sort fruit.txt | uniq | wc -l
+  223  sort fruit.txt | uniq -d
+  224  rm fruit.txt
+  225  ls
+  226  clear
+  227  vim fruit.txt
+  228  wc -l fruit.txt
+  229  sort fruit.txt | uniq | wc -l
+  230  sort fruit.txt | uniq -d
+  231  cat fruit.txt
+  232  sort fruit.txt | uniq
+  233  sort fruit.txt | uniq | wc -1
+  234  sort fruit.txt | uniq | -d
+  235  clear
+  236  vim data.txt
+  237  grep '^[0-9]\+$' data.txt | sort -n
+  238  grep '^[0-9]\+$' data.txt
+  239  pwd
+  240  ls
+  241  cd
+  242  pwd
+  243  cd test
+  244  pwd
+  245  ls
+  246  mkdir
+  247  git init
+  248  git add .
+  249  git remote add origin https://github.com/kanta-matic/linux-practice.git
+  250  git branch -M main
+  251  git push -u origin main
+  252  git status
+  253  git add .
+  254  git commit -m "First commit"
+  255  git push -u origin main
+  256  git config --global user.name "kanta-matic"
+  257  git config --global user.email "1124iwill@gmail.com"
+  258  git add .
+  259  git commit -m "First commit"
+  260  git push -u origin main
+  261  clear
+  262  sudo apt install gh
+  263  gh auth login
+  264  sudo apt install gh
+  265  sudo snap install gh
+  266  gh auth login
+  267  https://github.com/login/device
+  268  gh auth status
+  269  git push -u origin main
+  270  git pull --rebase origin main
+  271  git push -u origin main
+  272  git status
+  273  clear
+  274  pwd
+  275  cd
+  276  pwd
+  277  mkdir test01
+  278  mkdir test03
+  279  pwd
+  280  mkdir test02
+  281  ls
+  282  cd test02
+  283  pwd
+  284  ls
+  285  cd test02
+  286  vim student.txt
+  287  cat student.txt
+  288  awk '{print $1, $3}' student.txt
+  289  rm student.txt
+  290  clear
+  291  ls
+  292  cd
+  293  pwk
+  294  ls
+  295  pwd
+  296  mkdir test 04
+  297  mkdir test04
+  298  cd test02
+  299  vim student.txt
+  300  cat student.txt
+  301  awk '{$1,$3}' student.txt
+  302  awk '{print $1,$3}' student.txt
+  303  vim fruits.txt
+  304  cat fruits.txt
+  305  wc -1 fruits.txt
+  306  wc -l fruits.txt
+  307  sort fruits.txt | uniq | wc -l
+  308  clear
+  309  cat fruits.txt
+  310  sort fruit.txt | uniq -c
+  311  sort fruits.txt | uniq -c
+  312  sort fruits.txt | uniq -d
+  313  sort fruits.txt | uniq -c
+  314  vim numbers.txt
+  315  cat numbers.txt
+  316  rm numbers.txt
+  317  vim numbers.txt
+  318  clear
+  319  grep '^[0-9]*$' data.txt | sort -n
+  320  grep '^[0-9]*$' numbers.txt | sort -n
+  321  clear
+  322  grep '^[0-9]*$' numbers.txt | sort -n
+  323  clear
+  324  ls
+  325  rm fruits.txt
+  326  rm numbers.txt
+  327  rm student.txt
+  328  ls
+  329  clear
+  330  vim student.txt
+  331  cat student.txt
+  332  awk '{print $1, $3}' student.txt
+  333  clear
+  334  vim fruit.txt
+  335  cat fruit.txt
+  336  sort fruit.txt | uniq -d
+  337  sort fruit.txt | uniq -c
+  338  sort fruit.txt
+  339  vim data.txt
+  340  cat data.txt
+  341  grep '^[0-9]*$' | sort data.txt
+  342  grep '^[0-9]*$' data.txt | sort -n
+  343  clear
+  344  ls
+  345  rm data.txt fruit.txt student.txt
+  346  ls
+  347  vim student.txt
+  348  cat student.txt
+  349  awk '{print $1, $3}' student.txt
+  350  vim fruit.txt
+  351  cat fruit.txt
+  352  sort fruit.txt | uniq -c
+  353  sort fruit.txt | uniq -d
+  354  sort fruit.txt | uniq -l
+  355  sort -l fruit.txt
+  356  wc -l fruit.txt
+  357  wc fruit.txt
+  358  vim data.txt
+  359  rm data.txt
+  360  vim data.txt
+  361  cat data.txt
+  362  grep '^[0-9]*$' data.txt | sort -n
+  363  grep '^[0-9]*9' data.txt | sort -nr
+  364  grep '^[0-9]*$' data.txt | sort -nr
+  365  git add .
+  366  git commit -m "Day 2: practiced grep and sort commands"
+  367  git push
+  368  git add .
+  369  git init
+  370  git branch -M main
+  371  git remote add origin https://github.com/kanta-matic/linux-practice.git
+  372  git add .
+  373  git commit -m "Day 2: practiced grep and sort commands"
+  374  git push -u origin main
+  375  git pull origin main --rebase
+  376  git push -u origin main
+  377  git status
+  378  rm student.txt
+  379  git add student.txt
+  380  git rebase --continue
+  381  git push -u origin main
+  382  history
